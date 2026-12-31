@@ -19,6 +19,13 @@ Real-time Canvas system monitor with:
 - Compile-to-payload export
 - Full mobile + desktop, neon aesthetic locked
 
-Open `index.html` or the Pages URL. No build step.
+## Live steps
+
+1. Open https://antmanthepro.github.io/nexus-cortex/ (or open `index.html` locally; no build step).
+2. Watch the live kernel: metric nodes (CPU / Memory / GPU / Network) update, particles flow on the buses, and the core shows thermal state.
+3. Drag the metric nodes to rearrange the graph.
+4. Use the TRIGGERS (Spike CPU, Leak Mem, GPU Load, Net Burst, Cool Down) to push the simulation.
+5. Edit the LIVE KERNEL code and press HOT RELOAD KERNEL, or press COMPILE PAYLOAD to export it.
+6. Switch modes: IDLE, TRAIN, ARCHITECT, ANALYZE.
 
 Built by DoubleA @ AntManThePro.
